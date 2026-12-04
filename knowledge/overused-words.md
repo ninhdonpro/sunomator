@@ -1,5 +1,7 @@
 # Overused Words and Phrases for Lyrics
 
+*SunoMator - https://ninhdon.com/*
+
 This is a list of words and phrases that have become red flags for generic, AI-typical lyric writing. They are not strictly forbidden — most of them have legitimate concrete uses. The job of this list is to make the assistant pause and check whether a word is being used as a *concrete sensory detail* or as a *vague emotional placeholder*.
 
 The list applies **only to lyrics**, not to style prompts. Style prompts may use any of these words freely (e.g., "neon" is fine in a style prompt for synthwave; the question only arises in the lyrical content itself).

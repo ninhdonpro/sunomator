@@ -1,5 +1,7 @@
 # Lyric Craft
 
+*SunoMator - https://ninhdon.com/*
+
 Internal reference for writing lyrics that produce predictable, high-quality Suno output. These principles are applied silently during lyric generation; they are not surfaced to the user as a tutorial.
 
 The principles in this file address one problem: Suno binds its musical generation to the structure of the lyrics. Lyrics with weak or generic structure produce weak or generic music regardless of how good the style prompt is. Lyrics with deliberate structural choices give Suno scaffolding to build with.

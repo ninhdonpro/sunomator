@@ -1,5 +1,7 @@
 # AI Lyric Clichés to Avoid by Default
 
+*SunoMator - https://ninhdon.com/*
+
 This file documents patterns of writing that signal "AI-generated lyrics" — phrasings, sentiments, and metaphors that have been so overused in AI lyric output that they immediately read as artificial, lazy, or generic. The goal is to avoid these by default and replace them with specific, concrete imagery.
 
 ## How this list works

@@ -1,5 +1,7 @@
 # Meta-Tag Dictionary
 
+*SunoMator - https://ninhdon.com/*
+
 Reference of specialty meta-tags used inside square brackets `[ ]` in the Lyrics box. These are specific musical, vocal, and production techniques with documented Suno effects.
 
 For the basic bracket syntax, pipe stacking with `|`, common section tags like `[Verse]` and `[Chorus]`, and the rules around what goes in brackets versus parentheses, see `suno-tag-mechanics.md`. This file covers the additional specialty vocabulary, not the syntax basics.

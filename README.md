@@ -87,7 +87,7 @@ Hip Hop, Chillhop Rap, 2020s Vietnamese conversational rap, reflective, tender, 
 female vocal, duet, mixed gender harmony, call and response vocals, autotune, trap hi hats, drill, EDM synths, distorted guitar, orchestral strings, choir, shouting, party energy, fast tempo, club bass
 ```
 
-**Lyrics** (trích phần đầu, bản đầy đủ còn Verse 2, Bridge, Final Hook và Outro)
+**Lyrics** (bản đầy đủ, 2.903 ký tự)
 
 ```
 [Intro | instrumental, fingerpicked guitar, soft vinyl crackle]
@@ -103,6 +103,60 @@ Chiều ba mươi, bến xe vắng như vừa tan hội
 Tôi xách ba lô xẹp, vé ghế cuối gần cửa sau
 Điện thoại rung lên: "con tới đâu rồi?"
 Tôi gõ "sắp tới mẹ" mà xe chưa rời bãi đâu
+Người ta ôm thùng quà quê, bịch ổi, nải chuối chín cây
+Còn tôi hai bộ đồ cũ, một cái sạc đã gãy
+Phòng nhân sự nói gọn trong chừng năm phút đồng hồ vậy
+Tôi ký, tôi cười, ra thang máy mới run tay
+Hai chín tuổi, nộp hồ sơ mười chỗ, chưa chỗ nào gọi lại
+Tiền phòng trừ xong còn đủ một tấm vé này
+Mẹ tưởng tôi lên chức, vì tôi chưa dám nói
+Nên mẹ khoe cả xóm: "thằng út nhà tôi giỏi"
+[Hook | stacked backing voice, warm piano chords added]
+Về đi con, nhà vẫn còn để cửa
+Cơm trong nồi mẹ hâm lại từ sáng nay
+Túi trống tay không, mẹ chẳng hỏi nữa
+Chỉ cần con bước vào, ngồi xuống đây
+Xe có trễ bao lâu, mẹ vẫn đợi
+Về đi con, chiều ba mươi chưa tối
+[Verse 2 | steady rap, guitar and bass, a little warmer]
+Khói bếp trộn mùi lá dong, nồi bánh sôi giữa sân
+Dép tổ ong của mẹ chạy ra, nhanh hơn tuổi mẹ
+Tôi đứng sững đầu ngõ, chân không bước nổi gần
+Mẹ sờ mặt tôi, thở ra một tiếng rất nhẹ
+"Gầy đi rồi hả con", chỉ năm chữ thôi
+Tôi cười lại, giả bộ nắng làm cay mắt tôi
+Ba ngồi hiên lau chiếc Dream cũ, chẳng hỏi lương, chẳng hỏi chức
+Chỉ gật đầu một cái, như đã biết hết từ trước
+Mâm cơm dọn ra có bát canh măng tôi hay mê
+Mẹ gắp thịt đầy bát tôi, mẹ nói "ăn đi, nghe"
+Hóa ra thứ tôi giấu suốt chuyến xe
+Mẹ đã đọc xong từ lúc tôi chưa kịp kể
+[Hook | stacked backing voice, piano chords, fuller drums]
+Về đi con, nhà vẫn còn để cửa
+Cơm trong nồi mẹ hâm lại từ sáng nay
+Túi trống tay không, mẹ chẳng hỏi nữa
+Chỉ cần con bước vào, ngồi xuống đây
+Xe có trễ bao lâu, mẹ vẫn đợi
+Về đi con, chiều ba mươi chưa tối
+[Bridge | drums drop out, guitar and voice, hushed]
+Giao thừa, tivi đếm ngược, tôi nói nhỏ hơn tiếng quạt trần
+"Con mất việc từ tháng trước, con xin lỗi mẹ"
+Mẹ vỗ lưng tôi hai cái, nhẹ như hồi dỗ bé
+"Việc mất thì kiếm lại, tiền hết thì mình lo dần
+Chỉ có đường về nhà là mẹ phải giữ cho bằng được"
+Nên đèn bếp mẹ để sáng từ hôm con đi trước
+[Final Hook | full drums, piano chords, stacked backing voice, biggest lift]
+Về đi con, nhà vẫn còn để cửa
+Cơm trong nồi mẹ hâm lại từ sáng nay
+Túi trống tay không, mẹ chẳng hỏi nữa
+Con bước vào rồi, ngồi xuống đây
+Xe có trễ bao lâu, mẹ cũng đợi
+Về đi con, chiều ba mươi chưa tối
+[Outro | fingerpicked guitar alone, slow decay]
+Sáng mùng một, tôi ra sân nhặt lá dong cho mẹ
+Ba lô vẫn xẹp, nhưng vai tôi không còn nặng thế
+Ngoài ngõ có tiếng xe dừng, thêm một nhà mở cửa
+Mong đứa nào vừa xuống xe cũng có người đợi nữa
 ```
 
 Điểm đáng chú ý trong mẫu này:

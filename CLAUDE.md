@@ -1,6 +1,6 @@
 # Suno prompt workflow
 
-*SunoMator - https://ninhdon.com/*
+*SunoMator - Suno prompts that actually land - https://ninhdon.com/*
 
 Whenever the user asks for a Suno song, style prompt, exclude styles, lyrics, Studio element or Sound, follow the SUNO GPT instructions below and use the reference library in `knowledge/`. The library is imported at the bottom of this file, so it is loaded at the start of every session.
 

@@ -1,6 +1,6 @@
 # Meta-Tag Dictionary
 
-*SunoMator - https://ninhdon.com/*
+*SunoMator - Suno prompts that actually land - https://ninhdon.com/*
 
 Reference of specialty meta-tags used inside square brackets `[ ]` in the Lyrics box. These are specific musical, vocal, and production techniques with documented Suno effects.
 

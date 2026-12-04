@@ -1,6 +1,6 @@
 # Lyric Craft
 
-*SunoMator - https://ninhdon.com/*
+*SunoMator - Suno prompts that actually land - https://ninhdon.com/*
 
 Internal reference for writing lyrics that produce predictable, high-quality Suno output. These principles are applied silently during lyric generation; they are not surfaced to the user as a tutorial.
 

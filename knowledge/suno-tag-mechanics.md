@@ -1,6 +1,6 @@
 # Suno Tag Mechanics
 
-*SunoMator - https://ninhdon.com/*
+*SunoMator - Suno prompts that actually land - https://ninhdon.com/*
 
 How Suno's prompt language actually works. This is the foundation reference for building prompts that produce predictable results.
 

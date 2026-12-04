@@ -4,7 +4,7 @@
 
 How Suno's prompt language actually works. This is the foundation reference for building prompts that produce predictable results.
 
-Last updated for Suno v5.5.
+Last updated for Suno v6.
 
 ---
 

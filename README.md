@@ -2,7 +2,7 @@
 
 *SunoMator - Suno prompts that actually land - https://ninhdon.com/*
 
-Bộ quy tắc và thư viện kiến thức giúp Claude viết prompt cho Suno AI (v5.5): style, exclude styles, lyrics, Studio và Sounds, theo đúng cách Suno đọc prompt.
+Bộ quy tắc và thư viện kiến thức giúp Claude viết prompt cho Suno AI (v6): style, exclude styles, lyrics, Studio và Sounds, theo đúng cách Suno đọc prompt.
 
 ---
 
@@ -187,9 +187,16 @@ BPM và Key không ghi trong mô tả, bạn đặt trong Advanced Options của
 
 ## 4. Cách sử dụng
 
+### Cài đặt
+
+1. Mở **Claude Code**.
+2. Chọn thư mục dự án âm nhạc của bạn, ví dụ `Music`.
+3. Yêu cầu Claude Code cài đặt git này về: https://github.com/ninhdonpro/sunomator/
+   Bạn có thể nói thẳng: "Hãy cài đặt git này về: https://github.com/ninhdonpro/sunomator/"
+4. Sau khi tải xong, mở Claude Code trong thư mục `sunomator` vừa tải về để `CLAUDE.md` và `knowledge/` được nạp tự động ở đầu phiên.
+
 ### Chuẩn bị
 
-- Cài đặt và mở **Claude Code** trong thư mục dự án này, để `CLAUDE.md` và `knowledge/` được nạp tự động.
 - Với yêu cầu có nghệ sĩ hoặc bài hát cụ thể, Claude cần công cụ tìm kiếm web để tra cứu.
 
 ### Các bước
@@ -248,7 +255,7 @@ BPM và Key không ghi trong mô tả, bạn đặt trong Advanced Options của
 ### Lưu ý quan trọng
 
 - **Prompt tốt không bảo đảm kết quả giống hệt.** Suno có yếu tố ngẫu nhiên, hãy coi prompt là điểm khởi đầu và tinh chỉnh.
-- **Bộ quy tắc viết cho Suno v5.5.** Cách Suno phản hồi tag có thể đổi theo phiên bản. Khi thấy một từ mới gây nhiễu, hãy cập nhật vào `knowledge/suno-tag-mechanics.md`.
+- **Bộ quy tắc viết cho Suno v6.** Cách Suno phản hồi tag có thể đổi theo phiên bản. Khi thấy một từ mới gây nhiễu, hãy cập nhật vào `knowledge/suno-tag-mechanics.md`.
 - **Lời bài hát luôn là lời gốc.** SunoMator không chép lời bài hát có thật, kể cả khi bạn nhắc đến bài đó làm tham chiếu. Nếu bạn dán lời một bài có sẵn để "làm cover", SunoMator sẽ viết lời mới cùng cấu trúc. Lời do chính bạn viết thì được giữ nguyên.
 - **Style, exclude luôn bằng tiếng Anh.** Tag của Suno được hiểu tốt nhất bằng tiếng Anh. Chỉ lời bài hát theo ngôn ngữ bạn chọn.
 - **Chỉnh sửa quy tắc.** Muốn đổi cách SunoMator làm việc, sửa `CLAUDE.md`. Muốn bổ sung kiến thức, sửa hoặc thêm file trong `knowledge/` và nhớ nạp file đó ở cuối `CLAUDE.md` bằng dòng `@knowledge/ten-file.md`.
